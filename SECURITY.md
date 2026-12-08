@@ -28,6 +28,6 @@ Codex starts in read-only mode, but you can change that in the config. When you 
 
 ## Reporting a vulnerability
 
-If you find a way to make claudex run something you didn't ask for, write outside `.claudex/` and `~/.claudex/`, or leak prompts, replies or repo contents somewhere they shouldn't go, report it privately. Open this repository's **Security** tab and choose **Report a vulnerability**. If that option isn't shown, open an issue that says only that you have a security report, with no details, and a private channel will be arranged. Please don't put details in a public issue.
+If you find a way to make claudex run something you didn't ask for, write outside `.claudex/` and `~/.claudex/`, or leak prompts, replies or repo contents somewhere they shouldn't go, report it privately. Open this repository's **Security** tab and choose **Report a vulnerability**. Please don't put details in a public issue.
 
 This is a single-maintainer project with no bug bounty. You'll get an honest answer about whether and when it will be fixed.
