@@ -81,4 +81,4 @@ claudex keeps its files in `.claudex/` in your repo and talks only to git and th
 
 ## Contributing
 
-Issues and pull requests are welcome. For a dev setup, run `pip install -e . pytest`, then `pytest`. MIT licensed.
+Issues and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) covers the dev setup (`pip install -e . pytest`, then `pytest`) and what fits. To report a vulnerability, see [SECURITY.md](SECURITY.md). MIT licensed.
